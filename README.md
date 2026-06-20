@@ -1,38 +1,45 @@
-# Sonic.me — dump para preservação
+# Sonic.me — Preservation Dump
 
-Este repositório é um **dump estático, sem fins lucrativos**, do minigame gratuito **Sonic.me**
-(criador de avatar do 35º aniversário do Sonic), originalmente publicado em
-[sonic-me.com](https://sonic-me.com).
+This repository is a **non-profit static dump** of the free **Sonic.me** minigame
+(the Sonic 35th Anniversary avatar creator), originally published at
+https://sonic-me.com.
 
-O objetivo é **exclusivamente a preservação de software**: manter acessível um conteúdo gratuito
-e por tempo limitado, que pode sair do ar a qualquer momento. Não há qualquer intenção
-comercial, monetização ou ganho financeiro envolvido.
+Its sole purpose is **software preservation**: to keep accessible a free,
+time-limited piece of content that may be taken offline at any time. There is
+no commercial intent, monetization, or financial gain involved.
 
-## Sobre o conteúdo
+## About the Content
 
-- Todo o conteúdo (código, imagens, áudio, marcas e personagens) pertence à **SEGA** e/ou aos
-  seus respectivos detentores de direitos.
-- Sonic, Sonic the Hedgehog e logos relacionados são marcas registradas da **SEGA CORPORATION**.
-- Este projeto **não** é afiliado, patrocinado nem endossado pela SEGA.
-- A cópia foi modificada apenas para funcionar offline: as referências de arquivos foram
-  apontadas para os assets locais e os scripts de analytics/tracking/cookies foram removidos.
+* All content (including code, images, audio, trademarks, and characters) is
+  owned by **SEGA** and/or its respective rights holders.
+* Sonic, Sonic the Hedgehog, and related logos are registered trademarks of
+  **SEGA CORPORATION**.
+* This project is **not affiliated with, sponsored by, or endorsed by SEGA**.
+* The archived copy has only been modified to work offline: file references
+  were redirected to local assets, and analytics, tracking, and cookie-related
+  scripts were removed.
 
-## Como rodar localmente
+## Running Locally
 
-Por usar ES Modules, não funciona abrindo o arquivo direto (`file://`). Sirva por HTTP:
+Because the project uses ES Modules, it will not work when opened directly via
+`file://`. Serve it over HTTP instead:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Depois acesse: `http://localhost:8000/www.sonic-me.com/index.html`
+Then open:
 
-(Na raiz, `index.html` redireciona automaticamente para o jogo.)
+```text
+http://localhost:8000/www.sonic-me.com/index.html
+```
 
-## Aviso / Takedown
+(The root `index.html` automatically redirects to the game.)
 
-Se você é detentor dos direitos e deseja que este material seja removido, **basta entrar em
-contato** que farei a remoção imediatamente. Sem burocracia.
+## Disclaimer / Takedown Notice
 
-> If you are a rights holder and want this content taken down, just get in touch and I will
-> remove it right away.
+If you are a rights holder and would like this material removed, simply get in
+touch and I will take it down immediately. No questions asked.
+
+This repository is provided solely for archival and preservation purposes and
+does not claim ownership of any copyrighted material contained within.
